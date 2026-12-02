@@ -105,6 +105,13 @@
   date: 2026-11-15
   reference: https://github.com/jmfontaine/awesome-discogs/pull/10
   note: "Last commit on 2022-01-06."
+- name: "Discogger Tagger"
+  url: https://github.com/ghDaYuYu/foo_discogger
+  outcome: removed
+  reason: gone
+  date: 2026-12-01
+  reference: https://github.com/jmfontaine/awesome-discogs/pull/20
+  note: "The repository and its foobar2000.org component page both return not found."
 - name: "discogs (couwuch)"
   url: https://github.com/couwuch/discogs
   outcome: rejected

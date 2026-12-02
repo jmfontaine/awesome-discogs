@@ -116,7 +116,6 @@
 ## Music Tagging
 
 - [beets Discogs plugin](https://beets.readthedocs.io/en/stable/plugins/discogs.html) - Adds Discogs as a metadata source to the beets autotagger.
-- [Discogger Tagger](https://github.com/ghDaYuYu/foo_discogger) - foobar2000 component that tags files with data from a chosen Discogs release (source available).
 - [Jellyfin Discogs Plugin](https://github.com/jellyfin/jellyfin-plugin-discogs) - Adds Discogs as a metadata provider to Jellyfin.
 
 ## AI and MCP Servers
